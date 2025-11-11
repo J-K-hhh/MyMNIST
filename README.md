@@ -38,7 +38,7 @@ pip install -r requirements.txt
 python CreateModel.py
 ```
 
-The script trains for 100 epochs with a batch size of 80 and saves the resulting model; feel free to tweak the hyperparameters for faster experiments.
+The script trains for the epochs you enter with a batch size of 80 and saves the resulting model; feel free to tweak the hyperparameters for faster experiments.
 
 ### Running the Digit Recognizer
 
